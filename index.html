@@ -63,7 +63,7 @@
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
     
     <!-- Custom CSS -->
-    <link rel="stylesheet" href="./css/academic-simple.css?v=20261126-2">
+    <link rel="stylesheet" href="./css/academic-simple.css?v=20261229">
 </head>
 <body class="homepage">
     <!-- Header -->
@@ -143,6 +143,20 @@
             <section class="news">
                 <h2 class="section-title" id="news-title" data-en="News" data-zh="最新动态">最新动态</h2>
                 <ul class="news-list" tabindex="0" aria-labelledby="news-title">
+                    <li class="news-item">
+                        <span class="news-date">2026/12</span>
+                        <span class="news-content" data-en="Submitted a paper to <a href='https://arxiv.org/abs/2612.41775' target='_blank' rel='noopener noreferrer'>arXiv</a>."
+                              data-zh="一篇论文投至 <a href='https://arxiv.org/abs/2612.41775' target='_blank' rel='noopener noreferrer'>arXiv</a>。">
+                            一篇论文投至 <a href="https://arxiv.org/abs/2612.41775" target="_blank" rel="noopener noreferrer">arXiv</a>。
+                        </span>
+                    </li>
+                    <li class="news-item">
+                        <span class="news-date">2026/12</span>
+                        <span class="news-content" data-en="🎉 <a href='https://ghost233lism.github.io/GeoExperts-page/' target='_blank' rel='noopener noreferrer'>GeoExperts</a> has been accepted at ICLR 2027!"
+                              data-zh="🎉 <a href='https://ghost233lism.github.io/GeoExperts-page/' target='_blank' rel='noopener noreferrer'>GeoExperts</a> 被 ICLR 2027 接收！">
+                            🎉 <a href="https://ghost233lism.github.io/GeoExperts-page/" target="_blank" rel="noopener noreferrer">GeoExperts</a> 被 ICLR 2027 接收！
+                        </span>
+                    </li>
                     <li class="news-item">
                         <span class="news-date">2026/11</span>
                         <span class="news-content" data-en="Submitted a paper to <a href='https://arxiv.org/abs/2611.35460' target='_blank' rel='noopener noreferrer'>arXiv</a>."
@@ -273,6 +287,47 @@
             <section id="publications" class="publications">
                 <h2 class="section-title" data-en="Publications" data-zh="论文发表">论文发表</h2>
                 <p class="author-notation" data-en="* Equal contribution, † Corresponding author, ‡ Project lead" data-zh="* 同等贡献，† 通讯作者，‡ 项目负责人">* 同等贡献，† 通讯作者，‡ 项目负责人</p>
+
+                <div class="publication-item" id="geoexperts">
+                    <div class="publication-media">
+                        <video class="publication-image"
+                               data-src="https://ghost233lism.github.io/GeoExperts-page/media/geoexperts-en.mp4"
+                               poster="./img/geoexperts-preview.webp" muted loop playsinline preload="none"
+                               width="1280" height="720" aria-label="GeoExperts English video preview"></video>
+                    </div>
+                    <div class="publication-content">
+                        <h3 class="publication-title" lang="en">
+                            <a href="https://arxiv.org/abs/2612.41775" target="_blank" rel="noopener noreferrer">GeoExperts: Scaling Global Geocoding with Region-Aware LoRA Experts</a>
+                        </h3>
+                        <p class="publication-authors">
+                            <a href="https://ghost233lism.github.io/">Modi Jin</a> ·
+                            <a href="https://openreview.net/profile?id=~Chenyu_Ge1" target="_blank" rel="noopener noreferrer">Chenyu Ge</a> ·
+                            <a href="https://bbbbchan.github.io/" target="_blank" rel="noopener noreferrer">Boyuan Sun</a> ·
+                            <a href="https://mmcheng.net/cmm/" target="_blank" rel="noopener noreferrer">Ming-Ming Cheng</a> ·
+                            <a href="https://houqb.github.io/" target="_blank" rel="noopener noreferrer">Qibin Hou<sup>&dagger;</sup></a>
+                        </p>
+                        <div class="publication-venue-container">
+                            <p class="publication-venue">ICLR 2027</p>
+                            <div class="github-stats" data-repo="ghost233lism/GeoExperts">
+                                <span class="github-stat">
+                                    <i class="fab fa-github" aria-hidden="true"></i>
+                                    <span class="stat-value" data-type="stars" aria-label="GitHub stars">-</span>
+                                </span>
+                                <span class="github-stat">
+                                    <i class="fas fa-code-branch" aria-hidden="true"></i>
+                                    <span class="stat-value" data-type="forks" aria-label="GitHub forks">-</span>
+                                </span>
+                            </div>
+                        </div>
+                        <div class="publication-links">
+                            <a href="https://arxiv.org/abs/2612.41775" class="publication-link" data-en="[Paper]" data-zh="[论文]">[论文]</a>
+                            <a href="https://github.com/ghost233lism/GeoExperts" class="publication-link" data-en="[Code]" data-zh="[代码]">[代码]</a>
+                            <a href="https://ghost233lism.github.io/GeoExperts-page/" class="publication-link" data-en="[Project]" data-zh="[项目]">[项目]</a>
+                            <a href="https://huggingface.co/ghost233lism/GeoExperts" class="publication-link" data-en="[Model]" data-zh="[模型]">[模型]</a>
+                            <a href="https://huggingface.co/datasets/ghost233lism/GeoMosaic" class="publication-link" data-en="[Dataset]" data-zh="[数据集]">[数据集]</a>
+                        </div>
+                    </div>
+                </div>
 
                 <div class="publication-item">
                     <div class="publication-media">

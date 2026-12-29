@@ -376,7 +376,9 @@ section {
     margin-bottom: var(--spacing-lg);
 }
 
-.publications {
+#news-title,
+.publications,
+.publication-item[id] {
     scroll-margin-top: 6rem;
 }
 
@@ -647,6 +649,12 @@ section {
 }
 
 @media (max-width: 768px) {
+    #news-title,
+    .publications,
+    .publication-item[id] {
+        scroll-margin-top: 9rem;
+    }
+
     .navbar {
         flex-wrap: wrap;
         gap: var(--spacing-md);
